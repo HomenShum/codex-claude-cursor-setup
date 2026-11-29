@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skill": "plan-practical-agenda",
+  "trigger": "Use when an authorized day, week, or month agenda needs dated and actionable entries.",
+  "refusal": "Do not assume booking authority, publish private calendar details, or claim unverified hours or appointments are confirmed. If the date range cannot be determined, request clarification.",
+  "inputs": [
+    "date_range",
+    "time_zone",
+    "agenda_sources"
+  ],
+  "receipt": [
+    "skill",
+    "status",
+    "inputs",
+    "evidence",
+    "verification"
+  ],
+  "verification": {
+    "argv": [
+      "{python}",
+      "scripts/validate_skill_receipt.py",
+      "--contract",
+      "{skill_dir}/references/contract.json",
+      "--receipt",
+      "{receipt}"
+    ],
+    "success": "exit 0"
+  }
+}
