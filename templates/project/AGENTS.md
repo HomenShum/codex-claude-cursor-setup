@@ -58,6 +58,24 @@ burst, and sustained-use paths in proportion to risk.
   gate; later commits invalidate earlier revision claims. Preserve recovery
   evidence with a corrective commit and verify the actual consumer afterward.
 
+## Human-facing briefs
+
+Use this format for substantial status reports, handoffs, and decision briefs.
+Keep routine acknowledgments and simple results short.
+
+1. **Bottom line:** One sentence naming the outcome, decision, or blocker.
+2. **30-second overview:** What changed, why it matters, and what happens next.
+   Include just enough context for a reader who did not follow the work.
+3. **Key topics:** One line per topic, with its status or next step.
+4. **Details:** Group under the same topic names. Nest evidence, caveats, and
+   owner or deadline only where they help the reader verify or act.
+
+Use plain English and define unfamiliar terms on first use. Each layer should
+add information, not repeat an earlier layer. State whether an outcome is
+confirmed, estimated, or still unknown. Preserve technical receipts, exact
+error messages, and source links in the details where relevant. This changes
+presentation only; proof, approval, and handoff gates still apply.
+
 ## Definition of done
 
 [Name one user journey and the exact observable proof required for promotion.]
